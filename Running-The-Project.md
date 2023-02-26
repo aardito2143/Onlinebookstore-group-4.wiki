@@ -31,7 +31,8 @@ So the reason NodeJS is necessary is that you will need the dependencies and nod
 ## Starting a React App
 Now that you have NodeJS and all the dependencies installed you are ready to launch the application and see it in your browser. To do this make sure you are in the same directory where the file "index.js" is as that is what is known as the 'entry-point' for the application. Then simply run `npm start` from there and the app will begin to launch. In most cases your browser will open to the correct page automatically but in case it doesn't the console will display at what address and port it is hosted but by default it is usually http://localhost:3000.
 
-And that's it! You have successfully done everything you need in order to launch our project below are some additional tips!:
+And that's it! You have successfully done everything you need in order to launch our project below are some additional tips!
+### Additional Tips & Best Practices
 * React applications update on save, you don't need to restart the application each time you make changes to the code, once you hit save the application will refresh!
 * In both Firefox and Chrome, you can download the React Dev-Tools, this adds a few more React specific features to the Chrome/ Firefox dev tools to track the state of your components and even benchmark their performance
 * It is best practice that each time you pull a new version of the repo down that you run `npm install` just in case there are more dependencies that have been added
